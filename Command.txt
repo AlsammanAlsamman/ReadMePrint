@@ -1,0 +1,2 @@
+cd C:\Users\alsammana\Documents\ReadMePrint
+.venv\Scripts\python.exe convert_equations_to_markdown.py input --docx
